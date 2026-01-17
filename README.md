@@ -27,30 +27,22 @@ Chrome Extension that extracts Contacts, Deals, and Tasks from ActiveCampaign CR
     "lastSync": 123456789
   }
 }
-Features
-Deduplication by ID
+```
 
-Multi-tab race condition protection
+## Features
+- Deduplication by ID
+- Multi-tab race condition protection
+- Shadow DOM status indicator
+- Persistent storage
 
-Shadow DOM status indicator
-
-Persistent storage
-
-yaml
-Copy code
-
----
-
-# 11. Demo Video Checklist (Use This)
+## Demo Video Checklist
 
 ✅ Open Contacts → Extract  
 ✅ Show popup populated  
 ✅ Refresh page → data persists  
 ✅ Switch to Deals → Extract  
 ✅ Show Shadow DOM indicator  
-✅ Delete record (if added)  
-
----
+✅ Delete record (if added)
 
 ## Final Notes
 
