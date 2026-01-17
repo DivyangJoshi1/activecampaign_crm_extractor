@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* You can customize your theme here using @theme directive */
+@theme {
+  /* Add custom colors, fonts, etc. */
+}
